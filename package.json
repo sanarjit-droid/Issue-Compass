@@ -1,0 +1,24 @@
+{
+  "name": "issue-compass",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test src/insights.test.mjs src/jira.test.mjs preview/panel.test.cjs preview/edge.test.cjs scripts/plan.test.cjs",
+    "preview": "node preview/build.cjs",
+    "check:tooling": "node scripts/check-tooling.cjs",
+    "plan": "node scripts/plan.cjs",
+    "forge": "node scripts/check-tooling.cjs && forge",
+    "lint": "node scripts/check-tooling.cjs && forge lint"
+  },
+  "dependencies": {
+    "@forge/bridge": "7.5.1",
+    "@forge/react": "12.6.2",
+    "react": "18.3.1"
+  },
+  "devDependencies": {
+    "@forge/cli": "16.2.0",
+    "react-dom": "18.3.1",
+    "react-test-renderer": "18.3.1",
+    "typescript": "5.9.2"
+  }
+}

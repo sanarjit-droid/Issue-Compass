@@ -1,0 +1,10 @@
+node_modules/
+.forge/
+.env*
+.npmrc
+*.log
+coverage/
+evidence/
+review/
+*.zip
+preview/Issue-Compass-Preview.html
